@@ -48,16 +48,25 @@
                 </div>
             </div>
             <div class="hero-visual">
-                <div class="code-window">
+                <div class="terminal-label">
+                    <span class="label-icon">💻</span>
+                    <span class="label-text">Interactive Terminal</span>
+                    <span class="label-hint">Click to type</span>
+                </div>
+                <div class="code-window" id="terminal-window">
                     <div class="window-header">
                         <span></span><span></span><span></span>
+                        <div class="window-title">Terminal</div>
                     </div>
                     <div class="window-body">
-                        <p><span class="keyword">const</span> developer = {</p>
-                        <p>  <span class="property">skills</span>: [<span class="string">"Backend"</span>, <span class="string">"Frontend"</span>, <span class="string">"Cloud"</span>],</p>
-                        <p>  <span class="property">focus</span>: <span class="string">"Building Future"</span>,</p>
-                        <p>  <span class="property">passion</span>: <span class="string">"Innovation"</span></p>
-                        <p>};</p>
+                        <div class="terminal-output" id="terminal-output">
+                            <p class="terminal-line">Welcome to Aditya's Portfolio Terminal v1.0.0</p>
+                            <p class="terminal-line">Type 'help' for available commands...</p>
+                        </div>
+                        <div class="terminal-input-line">
+                            <span class="terminal-prompt">guest@portfolio:~$</span>
+                            <input type="text" class="terminal-input" id="terminal-input" autocomplete="off" spellcheck="false">
+                        </div>
                     </div>
                 </div>
             </div>

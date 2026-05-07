@@ -68,23 +68,24 @@
                     </div>
                 </div>
                 <div class="about-image">
-                    <div class="profile-card">
-                        <div class="card-header"></div>
-                        <div class="card-body">
-                            <div class="avatar">
-                                <i class="fas fa-user"></i>
+                    <div class="terminal-label">
+                        <span class="label-icon">💻</span>
+                        <span class="label-text">Interactive Terminal</span>
+                        <span class="label-hint">Click to type</span>
+                    </div>
+                    <div class="code-window" id="terminal-window">
+                        <div class="window-header">
+                            <span></span><span></span><span></span>
+                            <div class="window-title">Terminal</div>
+                        </div>
+                        <div class="window-body">
+                            <div class="terminal-output" id="terminal-output">
+                                <p class="terminal-line">Welcome to Aditya's Portfolio Terminal v1.0.0</p>
+                                <p class="terminal-line">Type 'help' for available commands...</p>
                             </div>
-                            <h3>Aditya Akella</h3>
-                            <p>Software Engineer</p>
-                            <div class="card-stats">
-                                <div>
-                                    <strong>15+</strong>
-                                    <p>Tech Stack</p>
-                                </div>
-                                <div>
-                                    <strong>4+</strong>
-                                    <p>Years Exp</p>
-                                </div>
+                            <div class="terminal-input-line">
+                                <span class="terminal-prompt">guest@portfolio:~$</span>
+                                <input type="text" class="terminal-input" id="terminal-input" autocomplete="off" spellcheck="false">
                             </div>
                         </div>
                     </div>
