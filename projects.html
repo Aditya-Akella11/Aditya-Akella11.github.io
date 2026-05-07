@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Aditya Akella</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1>ASA</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="projects.html" class="nav-link active">Projects</a></li>
+                    <li><a href="experience.html" class="nav-link">Experience</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Featured Projects</h1>
+            <p>Innovative solutions built with cutting-edge technologies</p>
+        </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="projects-detailed">
+        <div class="container">
+            <!-- Project 1: USDA AI Chatbot -->
+            <div class="project-detailed-card">
+                <div class="project-image-large">
+                    <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); height: 300px; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-robot" style="font-size: 80px; color: white; opacity: 0.3;"></i>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-header">
+                        <h2>USDA AI Chatbot</h2>
+                        <span class="project-badge highlight">Award Winner - Hack Midwest</span>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h3>Challenge</h3>
+                        <p>
+                            The U.S. Department of Agriculture offers numerous programs and financial aid options, 
+                            but farmers and agricultural professionals struggle to find relevant guidance specific to 
+                            their needs. We needed an intelligent system to provide context-aware, accurate information 
+                            about USDA programs in natural language.
+                        </p>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>Technical Implementation</h3>
+                        <div class="tech-details">
+                            <div class="tech-detail">
+                                <h4><i class="fas fa-cube"></i> RAG (Retrieval-Augmented Generation)</h4>
+                                <p>
+                                    Implemented RAG pipeline to combine vector similarity search with GPT's generative 
+                                    capabilities. Documents are embedded using OpenAI's embeddings API and stored in 
+                                    MongoDB Atlas Vector Search index for efficient semantic matching.
+                                </p>
+                            </div>
+                            <div class="tech-detail">
+                                <h4><i class="fas fa-link"></i> Vector Embeddings</h4>
+                                <p>
+                                    USDA program documentation is converted into vectors using OpenAI's embedding model, 
+                                    enabling semantic understanding beyond keyword matching. This allows the chatbot to 
+                                    understand intent and recommend relevant programs accurately.
+                                </p>
+                            </div>
+                            <div class="tech-detail">
+                                <h4><i class="fas fa-exchange-alt"></i> Prompt Engineering</h4>
+                                <p>
+                                    Crafted sophisticated system prompts to guide GPT responses, ensuring answers are 
+                                    accurate, contextual, and user-friendly. Context from vector search results is 
+                                    dynamically injected into prompts.
+                                </p>
+                            </div>
+                            <div class="tech-detail">
+                                <h4><i class="fas fa-shield-alt"></i> Security & Rate Limiting</h4>
+                                <p>
+                                    Implemented JWT authentication, API key management, and rate limiting to protect 
+                                    against abuse while ensuring system stability under high load.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>Key Features</h3>
+                        <ul class="feature-list">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <strong>Semantic Search:</strong> Understands meaning and context, not just keywords
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <strong>Context-Aware Responses:</strong> Provides personalized USDA program recommendations
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <strong>Real-time Learning:</strong> System improves with usage patterns and feedback
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <strong>Multi-turn Conversations:</strong> Maintains context across conversation history
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <strong>Fallback Handling:</strong> Graceful degradation with alternative suggestions
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <strong>Analytics Dashboard:</strong> Track usage patterns and optimize recommendations
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>Tech Stack</h3>
+                        <div class="tech-stack">
+                            <div class="stack-category">
+                                <strong>LLM & AI:</strong> OpenAI GPT-4, Embeddings API, RAG
+                            </div>
+                            <div class="stack-category">
+                                <strong>Database:</strong> MongoDB Atlas, Vector Search
+                            </div>
+                            <div class="stack-category">
+                                <strong>Backend:</strong> FastAPI, Python, REST APIs
+                            </div>
+                            <div class="stack-category">
+                                <strong>Frontend:</strong> Angular, TypeScript, Angular Material
+                            </div>
+                            <div class="stack-category">
+                                <strong>DevOps:</strong> Docker, Kubernetes, GitLab CI
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-outcome">
+                        <h3><i class="fas fa-star"></i> Outcome</h3>
+                        <p>
+                            The USDA AI Chatbot won the Hack Midwest hackathon, demonstrating the power of combining 
+                            vector search with LLM technology. The solution successfully bridges the gap between 
+                            farmers/agricultural professionals and complex USDA programs, making it easy to discover 
+                            relevant funding and assistance opportunities.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: Travel Discovery Application -->
+            <div class="project-detailed-card">
+                <div class="project-image-large">
+                    <div style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); height: 300px; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-plane" style="font-size: 80px; color: white; opacity: 0.3;"></i>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-header">
+                        <h2>Travel Discovery Application</h2>
+                        <span class="project-badge">Personal Project - In Progress</span>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h3>Overview</h3>
+                        <p>
+                            A full-stack mobile-first web application for discovering hotels and tourist attractions with a 
+                            Tinder-style swipe interface, featuring AI-powered travel recommendations and itinerary generation.
+                        </p>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>Core Features</h3>
+                        <ul class="feature-list">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <strong>Authentication System:</strong> JWT-based auth with bcrypt password hashing, 5-minute activity-based session timeout with auto-logout
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <strong>Location Discovery:</strong> Geocoding integration via Nominatim, location search with data override, pre-seeded data for major cities
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <strong>Swipe Interface:</strong> Tinder-style card swiping with Hammer.js gesture recognition, photo carousels with navigation counters
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <strong>Favorites Management:</strong> Save/unsave places and hotels, grouped by location with data integrity checks
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <strong>AI-Powered Trip Planning:</strong> Generate detailed multi-day itineraries based on saved places, customizable by pace, budget, and interests
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <strong>Activity-Based Session Management:</strong> Global directive tracking user activity to extend session on interaction
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>AI/ML Integration</h3>
+                        <div class="tech-details">
+                            <div class="tech-detail">
+                                <h4><i class="fas fa-brain"></i> City Data Generation</h4>
+                                <p>
+                                    Uses OpenAI GPT-3.5-turbo to generate 12-15 real attractions and 8-10 hotels per city with 
+                                    accurate GPS coordinates, descriptions, ratings, and pros/cons.
+                                </p>
+                            </div>
+                            <div class="tech-detail">
+                                <h4><i class="fas fa-map-marked-alt"></i> AI-Powered Itinerary Generation</h4>
+                                <p>
+                                    Generates personalized, day-by-day trip schedules using user's saved places and hotels. Creates 
+                                    morning/afternoon/evening activities with travel tips, duration estimates, hotel recommendations, 
+                                    packing tips, and budget estimates based on personalized preferences and saved data.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>Technical Highlights</h3>
+                        <div class="tech-details">
+                            <div class="tech-detail">
+                                <h4><i class="fas fa-tachometer-alt"></i> Performance Optimization</h4>
+                                <p>
+                                    MongoDB caching, query limits (max 15 results per endpoint), efficient pagination, 
+                                    and async operations throughout the application.
+                                </p>
+                            </div>
+                            <div class="tech-detail">
+                                <h4><i class="fas fa-chart-bar"></i> User Analytics</h4>
+                                <p>
+                                    Visit tracking with automatic increment on login/register, statistics dashboard, 
+                                    and user profile with metrics (saved items, total site visitors).
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-section">
+                        <h3>Tech Stack</h3>
+                        <div class="tech-stack">
+                            <div class="stack-category">
+                                <strong>Frontend:</strong> Angular 17, Angular Material, SCSS, TypeScript, Hammer.js
+                            </div>
+                            <div class="stack-category">
+                                <strong>Backend:</strong> Python FastAPI, Motor (async MongoDB), JWT authentication
+                            </div>
+                            <div class="stack-category">
+                                <strong>Database:</strong> MongoDB (7 collections with optimized schema)
+                            </div>
+                            <div class="stack-category">
+                                <strong>AI/ML:</strong> OpenAI GPT-3.5-turbo, RAG, Vector Search
+                            </div>
+                            <div class="stack-category">
+                                <strong>External APIs:</strong> Nominatim (geocoding), Unsplash (photos)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-outcome">
+                        <h3><i class="fas fa-code"></i> Status</h3>
+                        <p>
+                            Currently under active development as a personal project. Built with enterprise-grade error handling, 
+                            security, and scalability practices. Continuously enhancing AI capabilities and user experience features.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Aditya Akella. Built with passion for technology.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
